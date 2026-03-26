@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toast UI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="main">
+  <h1>K25_CNTT_HN</h1>
+  <p>Toast Notification<br>System</p>
+
+  <div class="card">
+    <span class="label">• LIVE DEMO - TRIGGER TOASTS</span>
+
+    <div class="btn-group">
+      <button class="btn success" onclick="showToast('success')"><i class="fa-solid fa-circle-check"></i> Success </button>
+      <button class="btn error" onclick="showToast('error')"><i class="fa-solid fa-circle-xmark"></i> Error</button>
+      <button class="btn info" onclick="showToast('info')"><i class="fa-solid fa-circle-info"></i> Info</button>
+      <button class="btn warning" onclick="showToast('warning')"><i class="fa-solid fa-triangle-exclamation"></i> Warning</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast-container"></div>
+
+<script src="java.js  "></script>
+</body>
+</html>
